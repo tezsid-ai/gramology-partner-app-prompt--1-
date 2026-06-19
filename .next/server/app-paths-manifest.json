@@ -1,10 +1,5 @@
 {
-  "/api/dashboard/route": "app/api/dashboard/route.js",
-  "/api/farmers/route": "app/api/farmers/route.js",
-  "/api/wallet/route": "app/api/wallet/route.js",
-  "/api/tickets/route": "app/api/tickets/route.js",
   "/login/page": "app/login/page.js",
-  "/(dashboard)/page": "app/(dashboard)/page.js",
   "/(dashboard)/farmers/page": "app/(dashboard)/farmers/page.js",
   "/(dashboard)/wallet/page": "app/(dashboard)/wallet/page.js",
   "/(dashboard)/tickets/page": "app/(dashboard)/tickets/page.js",

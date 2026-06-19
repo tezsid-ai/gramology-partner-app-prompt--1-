@@ -305,3 +305,25 @@ export function insertActivity(activity: Omit<Activity, "id" | "partnerId" | "cr
   activities.unshift(newActivity); // Add to the top
   return newActivity;
 }
+
+export function insertRefund(refund: Omit<Refund, "id" | "partnerId" | "createdAt" | "status">): Refund {
+  const newRefund: Refund = {
+    ...refund,
+    id: refunds.length + 1,
+    partnerId: 1,
+    status: "Requested",
+    createdAt: new Date(),
+  };
+  refunds.push(newRefund);
+
+  // Auto-generate activity
+  insertActivity({
+    type: "refund",
+    title: `Refund requested: #${newRefund.id}`,
+    description: newRefund.reason,
+    amount: newRefund.amount,
+  });
+
+  return newRefund;
+}
+
