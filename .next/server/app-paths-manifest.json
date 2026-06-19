@@ -1,7 +1,0 @@
-{
-  "/login/page": "app/login/page.js",
-  "/(dashboard)/farmers/page": "app/(dashboard)/farmers/page.js",
-  "/(dashboard)/wallet/page": "app/(dashboard)/wallet/page.js",
-  "/(dashboard)/tickets/page": "app/(dashboard)/tickets/page.js",
-  "/(dashboard)/more/page": "app/(dashboard)/more/page.js"
-}

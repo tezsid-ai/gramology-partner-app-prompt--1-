@@ -40,6 +40,30 @@ export default function DashboardLayout({
 
   return (
     <div className="min-h-screen bg-[#FAFAF7] dark:bg-[#12180F] text-[#1A1F1C] dark:text-[#F0F2EF]">
+      {/* Sticky Header */}
+      <header className="sticky top-0 bg-white/80 dark:bg-[#1B2318]/80 backdrop-blur-md border-b border-[#E7E9E4] dark:border-[#2A3324] z-40 transition-colors">
+        <div className="max-w-3xl mx-auto px-4 h-16 flex items-center justify-between">
+          <Link
+            href="/"
+            className="group flex items-center transition-transform hover:scale-[1.02] active:scale-[0.98]"
+          >
+            <div className="bg-white px-3 py-1.5 rounded-xl shadow-sm border border-[#E7E9E4] dark:border-transparent flex items-center justify-center">
+              <img
+                src="/logo.jpg"
+                alt="Gramology Logo"
+                className="h-6 w-auto object-contain"
+              />
+            </div>
+          </Link>
+          <div className="flex items-center gap-2">
+            <span className="h-2 w-2 rounded-full bg-[#1F7A38] dark:bg-[#52C471] animate-pulse" />
+            <span className="text-[11px] font-semibold tracking-wider uppercase text-[#1D6F33] dark:text-[#52C471]">
+              Partner Portal
+            </span>
+          </div>
+        </div>
+      </header>
+
       <main className="pb-24 max-w-3xl mx-auto">{children}</main>
       <nav className="fixed bottom-0 left-0 right-0 bg-white dark:bg-[#1B2318] border-t border-[#E7E9E4] dark:border-[#2A3324] z-50">
         <div className="max-w-3xl mx-auto flex justify-around items-center h-16">

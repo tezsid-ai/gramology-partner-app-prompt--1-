@@ -57,8 +57,12 @@ export default function LoginPage() {
       </div>
 
       <div className="flex-1 flex flex-col items-center justify-center px-6 pb-20">
-        <div className="w-20 h-20 rounded-2xl bg-[#1F7A38] flex items-center justify-center mb-6">
-          <span className="text-white text-3xl font-bold">G</span>
+        <div className="bg-white px-5 py-3 rounded-2xl shadow-sm border border-[#E7E9E4] dark:border-transparent mb-8 flex items-center justify-center transition-all duration-300 hover:shadow-md hover:scale-[1.03] active:scale-[0.98]">
+          <img
+            src="/logo.jpg"
+            alt="Gramology Logo"
+            className="h-12 w-auto object-contain"
+          />
         </div>
         <h1 className="text-2xl font-bold text-[#1A1F1C] dark:text-[#F0F2EF] text-center">{t("welcome")}</h1>
         <p className="mt-2 text-sm text-[#6B7280] dark:text-[#9CA3AF] text-center">{t("partnerAppDesc")}</p>
